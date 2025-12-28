@@ -1,0 +1,9 @@
+/* Ember supports plain CSS out of the box. More info: https://cli.emberjs.com/release/advanced-use/stylesheets/ */
+@import "templates/application";
+@import "components/todo-list";
+@import "components/todo-add";
+@import "components/todo";
+
+h1, h2, h3, h4, h5,h6, span{
+    color: #333
+}

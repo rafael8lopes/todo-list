@@ -1,12 +1,10 @@
 import { pageTitle } from 'ember-page-title';
-import { WelcomePage } from 'ember-welcome-page';
+import TodoList from 'todo-list/components/todo-list';
 
 <template>
   {{pageTitle "TodoList"}}
 
-  {{outlet}}
-
-  {{! The following component displays Ember's default welcome message. }}
-  <WelcomePage />
-  {{! Feel free to remove this! }}
+  <div class="application">
+    <TodoList />
+  </div>
 </template>

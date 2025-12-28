@@ -1,0 +1,18 @@
+.todo-add{
+    margin-bottom: 2rem;
+
+    &__input{
+        border: 0;
+        border-bottom: 1px solid rgba(0,0,0,0.4);
+        width: 15rem;
+        margin-right: 1rem
+    }
+
+    &__button{
+        width: 6rem;
+        height: 1.5rem;
+        border: 0;
+        border-radius: 5px;
+        color: #333
+    }
+}
